@@ -1,0 +1,13 @@
+{
+  "name": "affiliate-automation-mvp",
+  "version": "1.0.0",
+  "description": "MVP: post affiliate links to multiple platforms (Lovable-ready)",
+  "main": "post_all.js",
+  "scripts": {
+    "start": "node post_all.js"
+  },
+  "dependencies": {
+    "axios": "^1.4.0",
+    "form-data": "^4.0.0"
+  }
+}

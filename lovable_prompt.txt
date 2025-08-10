@@ -1,0 +1,14 @@
+Build a free-tier multi-channel affiliate promotion app.
+
+UI:
+- Single dashboard where user pastes per-platform affiliate link and message.
+- Mobile-first, minimal UI, one page.
+
+Backend:
+- Node.js serverless functions for posting to Telegram, WordPress, Pinterest, Instagram, Facebook, TikTok.
+- Use Supabase optional for logs.
+- Config is stored in config.json.
+- Environment variables for all API keys.
+- No music. No paid services.
+
+Output a Lovable import package that deploys serverless endpoints and sets cron to call post_all.js daily.

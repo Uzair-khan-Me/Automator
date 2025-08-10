@@ -1,0 +1,42 @@
+{
+  "telegram": {
+    "enabled": true,
+    "link": "https://jvz1.com/c/3286533/412706/",
+    "message": "Promo: https://jvz1.com/c/3286533/412706/",
+    "chat_id": "PLACEHOLDER_CHAT_ID"
+  },
+  "wordpress": {
+    "enabled": false,
+    "link": "https://jvz1.com/c/3286533/412706/",
+    "title": "Promo: Quick Offer",
+    "wp_url": "https://yourblog.com/wp-json/wp/v2/posts"
+  },
+  "pinterest": {
+    "enabled": false,
+    "link": "https://jvz1.com/c/3286533/412706/",
+    "board_id": "YOUR_BOARD_ID",
+    "image_url": "https://via.placeholder.com/800x600.png?text=Promo"
+  },
+  "instagram": {
+    "enabled": false,
+    "link": "https://jvz1.com/c/3286533/412706/",
+    "image_url": "https://via.placeholder.com/800x600.png?text=Promo",
+    "caption": "Check this out: https://jvz1.com/c/3286533/412706/"
+  },
+  "facebook": {
+    "enabled": false,
+    "link": "https://jvz1.com/c/3286533/412706/",
+    "message": "Check this out: https://jvz1.com/c/3286533/412706/"
+  },
+  "tiktok": {
+    "enabled": false,
+    "link": "https://jvz1.com/c/3286533/412706/",
+    "caption": "Must see: https://jvz1.com/c/3286533/412706/"
+  },
+  "yourls": {
+    "enabled": false,
+    "api_url": "https://your-yourls.com/yourls-api.php",
+    "signature": "YOUR_SIGNATURE",
+    "link": "https://jvz1.com/c/3286533/412706/"
+  }
+}
